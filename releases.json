@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "tag_name": "v1.15.11",
+    "draft": false,
+    "prerelease": false,
+    "body": "Prueba de Waze: recuperación acotada del recuadro después de una apertura a pantalla completa; conserva controles multimedia y firma de Astra Dash.",
+    "assets": [
+      {
+        "name": "astra-dash-1.15.11.apk",
+        "browser_download_url": "https://api.github.com/repos/scantec77-diag/Astra-Dash-Updates/contents/releases/1.15.11/astra-dash-1.15.11.apk?ref=main",
+        "size": 2704996
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://api.github.com/repos/scantec77-diag/Astra-Dash-Updates/contents/releases/1.15.11/SHA256SUMS.txt?ref=main",
+        "size": 89
+      }
+    ]
+  }
+]
