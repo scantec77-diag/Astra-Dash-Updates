@@ -1,5 +1,23 @@
 [
   {
+    "tag_name": "v2.0.8",
+    "draft": false,
+    "prerelease": false,
+    "body": "Astra Dash 2.0.8 · El primer Play solicita iniciar MyTuner detrás de Waze y reproducir sin un segundo toque. Flechas para anterior y siguiente. Incluye el reintento de ocultar la barra de Android. Pendiente prueba en dispositivo.",
+    "assets": [
+      {
+        "name": "astra-dash-2.0.8.apk",
+        "browser_download_url": "https://raw.githubusercontent.com/scantec77-diag/Astra-Dash-Updates/main/releases/2.0.8/astra-dash-2.0.8.apk",
+        "size": 4987062
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://raw.githubusercontent.com/scantec77-diag/Astra-Dash-Updates/main/releases/2.0.8/SHA256SUMS.txt",
+        "size": 87
+      }
+    ]
+  },
+  {
     "tag_name": "v2.0.6",
     "draft": false,
     "prerelease": false,
