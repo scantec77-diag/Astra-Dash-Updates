@@ -1,5 +1,23 @@
 [
   {
+    "tag_name": "v2.0.13",
+    "draft": false,
+    "prerelease": false,
+    "body": "Astra Dash 2.0.13: Diagnóstico avanzado NWD de solo lectura, inventario de paquetes y servicios, propiedades relevantes e informe copiable. Exportación opcional de APK base de sistema a archivo elegido por el usuario. Sin root ni cambios al firmware. Tensión MCU todavía pendiente de identificar; permanece — V.",
+    "assets": [
+      {
+        "name": "astra-dash-2.0.13.apk",
+        "browser_download_url": "https://raw.githubusercontent.com/scantec77-diag/Astra-Dash-Updates/main/releases/2.0.13/astra-dash-2.0.13.apk",
+        "size": 5023926
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://raw.githubusercontent.com/scantec77-diag/Astra-Dash-Updates/main/releases/2.0.13/SHA256SUMS.txt",
+        "size": 88
+      }
+    ]
+  },
+  {
     "tag_name": "v2.0.12",
     "draft": false,
     "prerelease": false,
