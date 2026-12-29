@@ -1,5 +1,23 @@
 [
   {
+    "tag_name": "v2.0.2",
+    "draft": false,
+    "prerelease": false,
+    "body": "Astra Dash 2.0.2 · Canal estable público sin token. Desde 2.0.1, instalá esta APK manualmente sin desinstalar.",
+    "assets": [
+      {
+        "name": "astra-dash-2.0.2.apk",
+        "browser_download_url": "https://raw.githubusercontent.com/scantec77-diag/Astra-Dash-Updates/main/releases/2.0.2/astra-dash-2.0.2.apk",
+        "size": 4970678
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://raw.githubusercontent.com/scantec77-diag/Astra-Dash-Updates/main/releases/2.0.2/SHA256SUMS.txt",
+        "size": 87
+      }
+    ]
+  },
+  {
     "tag_name": "v2.0.1",
     "draft": false,
     "prerelease": false,
